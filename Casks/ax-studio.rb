@@ -7,6 +7,8 @@ cask "ax-studio" do
   desc "AI workspace for cloud models, local inference, tools, artifacts, and research workflows"
   homepage "https://github.com/defai-digital/ax-studio"
 
+  disable! date: "2026-06-11", because: "the macOS Apple Silicon release asset has not been published yet"
+
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"
 
