@@ -4,6 +4,11 @@ Official Homebrew tap for [AX Studio](https://github.com/defai-digital/ax-studio
 
 ## Installation
 
+The tap is available, but the cask is disabled until the signed macOS Apple
+Silicon `.dmg` is published on GitHub Releases.
+
+After the release asset is published:
+
 ```bash
 brew tap defai-digital/ax-studio
 brew install --cask ax-studio
