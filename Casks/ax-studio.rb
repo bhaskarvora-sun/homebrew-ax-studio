@@ -1,6 +1,6 @@
 cask "ax-studio" do
-  version "1.3.3"
-  sha256 :no_check # replaced automatically by CI during release
+  version "1.3.4"
+  sha256 "d30826d86f0b79445e703b1dae35a8af2c449e11a2f53ed265f1455c67a890c7"
 
   url "https://github.com/defai-digital/ax-studio/releases/download/v#{version}/Ax-Studio_#{version}_aarch64.dmg"
   name "AX Studio"
@@ -8,7 +8,7 @@ cask "ax-studio" do
   homepage "https://github.com/defai-digital/ax-studio"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Ax-Studio.app"
 
