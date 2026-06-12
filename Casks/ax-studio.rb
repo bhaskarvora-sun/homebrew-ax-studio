@@ -1,6 +1,6 @@
 cask "ax-studio" do
-  version "1.3.4"
-  sha256 "d30826d86f0b79445e703b1dae35a8af2c449e11a2f53ed265f1455c67a890c7"
+  version "1.3.7"
+  sha256 "85134c5f3a9bdc535433c1031292c34c6d874b988eb32f6e253d95f8a1113ca8"
 
   url "https://github.com/defai-digital/ax-studio/releases/download/v#{version}/Ax-Studio_#{version}_aarch64.dmg"
   name "AX Studio"
